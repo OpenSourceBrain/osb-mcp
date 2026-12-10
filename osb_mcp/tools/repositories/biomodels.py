@@ -50,7 +50,7 @@ async def list_biomodels_versions(
     Do not use for:
     - Listing files (use the list_biomodels_files tool instead).
 
-    Example: list_biomodels_versions(url="https://www.ebi.ac.uk/biomodels/BIOMD0000000001")
+    Example: list_biomodels_versions(url="https://biomodels.org/BIOMD0000000001")
 
     Args:
         url: BioModels model URL (e.g.
@@ -94,7 +94,7 @@ async def list_biomodels_files(
     - Downloading files (use the download_files tool instead).
     - Listing revisions (use the list_biomodels_versions tool instead).
 
-    Example: list_biomodels_files(url="https://www.ebi.ac.uk/biomodels/BIOMD0000000001")
+    Example: list_biomodels_files(url="https://biomodels.org/BIOMD0000000001")
 
     Args:
         url: BioModels model URL (e.g.
